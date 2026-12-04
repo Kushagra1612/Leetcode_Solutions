@@ -12,23 +12,14 @@
 class Solution {
 public:
     vector<int> preorderTraversal(TreeNode* root) {
-         vector<int> preorder;
-        if(root==NULL) return preorder;
-
-        stack<TreeNode*> st;
-        st.push(root);
-        while(!st.empty()){
-            root=st.top();
-            st.pop();
-            preorder.push_back(root->val);
-            if(root->right!= NULL){
-            st.push(root->right);
-        }
-            if(root->left!= NULL){
-            st.push(root->left);
-        }
-        
+        vector<int> result;
+        dfs(root,result);
+        return result;
     }
-    return preorder;
+    void dfs(TreeNode* node, vector<int> &result){
+        if(!node) return ;
+        result.push_back(node->val);
+        dfs(node->left,result);
+        dfs(node->right,result);
     }
 };
