@@ -704,6 +704,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0112-path-sum](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0112-path-sum/) | Easy |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -723,6 +724,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0112-path-sum](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0112-path-sum/) | Easy |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -834,6 +836,7 @@
 | [0099-recover-binary-search-tree](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0101-symmetric-tree/) | Easy |
+| [0112-path-sum](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0112-path-sum/) | Easy |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -902,6 +905,7 @@
 | [0101-symmetric-tree](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
+| [0112-path-sum](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0112-path-sum/) | Easy |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [1306-jump-game-iii](https://github.com/Kushagra1612/Leetcode_Solutions/tree/main/1306-jump-game-iii/) | Medium |
