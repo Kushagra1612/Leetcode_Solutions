@@ -1,45 +1,28 @@
-/**
- * Definition for a binary tree node.
- * struct TreeNode {
- *     int val;
- *     TreeNode *left;
- *     TreeNode *right;
- *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
- *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
- * };
- */
 class Solution {
 public:
-    typedef unsigned long long ll;
     int widthOfBinaryTree(TreeNode* root) {
-        
-        queue<pair<TreeNode*,ll>> que;
-        que.push({root,0});
-        ll maxWidth=0;
-
-        while(!que.empty()){
-
-            ll L=que.front().second;
-            ll R=que.back().second;
-
-            maxWidth=max(maxWidth,R-L+1);
-
-            ll n=que.size();
-
-            while(n--){
-                TreeNode* curr=que.front().first;
-                ll idx=que.front().second;
-                que.pop();
-
-                if(curr->left)
-                que.push({curr->left,2*idx+1});
-
-                if(curr->right)
-                que.push({curr->right,2*idx+2});
-
-            }
-        }
+        int maxWidth = 0;
+        vector<long long> leftmostIndices;
+        dfs(root, 0, 0, leftmostIndices, maxWidth);
         return maxWidth;
+    }
+
+private:
+    void dfs(TreeNode* node, int depth, long long index,
+             vector<long long>& leftmostIndices, int& maxWidth) {
+        if (!node) return;
+
+        // First node at this depth is the leftmost
+        if (depth == (int)leftmostIndices.size()) {
+            leftmostIndices.push_back(index);
+        }
+
+        long long width = index - leftmostIndices[depth] + 1;
+        maxWidth = max(maxWidth, (int)width);
+
+        // Normalize to prevent index overflow
+        long long normalizedIndex = index - leftmostIndices[depth];
+        dfs(node->left, depth + 1, 2 * normalizedIndex, leftmostIndices, maxWidth);
+        dfs(node->right, depth + 1, 2 * normalizedIndex + 1, leftmostIndices, maxWidth);
     }
 };
